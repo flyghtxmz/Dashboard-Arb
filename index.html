@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Operacional</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="logo">DA</span>
+          <div>
+            <h1>Dashboard</h1>
+            <p>Operações</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a class="active" href="#">Visão geral</a>
+          <a href="#">Pedidos</a>
+          <a href="#">Clientes</a>
+          <a href="#">Relatórios</a>
+          <a href="#">Configurações</a>
+        </nav>
+        <div class="sidebar-card">
+          <h4>Meta do mês</h4>
+          <p>R$ 980 mil</p>
+          <button type="button">Acompanhar</button>
+        </div>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <div>
+            <h2>Olá, Equipe!</h2>
+            <p>Resumo diário das operações</p>
+          </div>
+          <div class="topbar-actions">
+            <input type="search" placeholder="Buscar" />
+            <button type="button">Exportar</button>
+          </div>
+        </header>
+
+        <section class="kpis">
+          <article>
+            <span>Receita total</span>
+            <h3>R$ 425.780</h3>
+            <p class="trend up">+12.5% vs. semana anterior</p>
+          </article>
+          <article>
+            <span>Novos clientes</span>
+            <h3>1.284</h3>
+            <p class="trend up">+8.1% vs. semana anterior</p>
+          </article>
+          <article>
+            <span>Conversão</span>
+            <h3>4,7%</h3>
+            <p class="trend down">-0,6% vs. semana anterior</p>
+          </article>
+          <article>
+            <span>Ticket médio</span>
+            <h3>R$ 329</h3>
+            <p class="trend up">+3,2% vs. semana anterior</p>
+          </article>
+        </section>
+
+        <section class="grid">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Performance por canal</h3>
+              <button type="button">Detalhar</button>
+            </div>
+            <div class="bars" id="channel-bars">
+              <div class="bar" style="--value: 82%">
+                <span>Orgânico</span>
+                <strong>82%</strong>
+              </div>
+              <div class="bar" style="--value: 64%">
+                <span>Mídia paga</span>
+                <strong>64%</strong>
+              </div>
+              <div class="bar" style="--value: 48%">
+                <span>Email</span>
+                <strong>48%</strong>
+              </div>
+              <div class="bar" style="--value: 35%">
+                <span>Indicação</span>
+                <strong>35%</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Alertas ativos</h3>
+              <button type="button">Ver todos</button>
+            </div>
+            <ul class="alerts">
+              <li>
+                <span class="dot warning"></span>
+                Atraso na expedição (24 pedidos)
+              </li>
+              <li>
+                <span class="dot info"></span>
+                Pico de tráfego no app móvel
+              </li>
+              <li>
+                <span class="dot danger"></span>
+                SLA crítico em 3 contas-chave
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="panel table-panel">
+          <div class="panel-header">
+            <h3>Pedidos recentes</h3>
+            <button type="button">Atualizar</button>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Cliente</th>
+                <th>Status</th>
+                <th>Valor</th>
+                <th>Canal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#3492</td>
+                <td>Clínica Horizonte</td>
+                <td><span class="status success">Confirmado</span></td>
+                <td>R$ 18.400</td>
+                <td>Orgânico</td>
+              </tr>
+              <tr>
+                <td>#3491</td>
+                <td>Mercado Central</td>
+                <td><span class="status warning">Em análise</span></td>
+                <td>R$ 7.820</td>
+                <td>Mídia paga</td>
+              </tr>
+              <tr>
+                <td>#3490</td>
+                <td>Grupo Serras</td>
+                <td><span class="status danger">Risco</span></td>
+                <td>R$ 12.300</td>
+                <td>Email</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
